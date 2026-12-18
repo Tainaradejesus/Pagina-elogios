@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página de Elogios</title>
+<style>
+  body { background: black; color: white; font-family: sans-serif; text-align: center; padding: 20px; }
+  h1 { color: pink; }
+  button { display: block; margin: 16px auto; padding: 16px 24px; font-size: 20px; border-radius: 12px; border: none; background: #222; color: white; }
+  #elogio { font-size: 36px; font-weight: bold; color: pink; min-height: 50px; }
+</style>
+</head>
+<body>
+<h1>🖤 Você não é bonita</h1>
+<p>Você é...</p>
+<button onclick="sortear()">💗 Aperta aqui</button>
+<p id="elogio"></p>
+<script>
+let elogios = ['atraente', 'encantadora', 'formosa', 'airosa', 'elegante', 'esbelta', 'garbosa', 'galante', 'bem-apessoada', 'apolínea', 'donairosa', 'harmoniosa', 'graciosa', 'jeitosa', 'venusta', 'perfeita', 'bem-feita', 'bem-acabada', 'bem-proporcionada', 'catita', 'caprichada', 'deslumbrante'];
+function sortear() {
+  let numero = Math.floor(Math.random() * elogios.length);
+  document.getElementById('elogio').textContent = elogios[numero] + ' 💗';
+}
+</script>
+</body>
+</html>
